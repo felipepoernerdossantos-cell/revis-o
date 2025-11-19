@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Portfólio</title>
+
+    <!-- CSS EMBUTIDO -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        header nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: #222;
+        }
+
+        header nav h1 {
+            color: #fff;
+        }
+
+        header nav ul {
+            display: flex;
+            gap: 20px;
+        }
+
+        header nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        /* HERO */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(to right, #4b79a1, #283e51);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            border: none;
+            background: #fff;
+            color: #333;
+            margin-top: 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        /* SEÇÕES */
+        .sobre, .conceitos, .contato {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .conceitos {
+            background: #e9eef2;
+        }
+
+        .conceitos h2 {
+            margin-bottom: 25px;
+        }
+
+        .conceitos p {
+            max-width: 900px;
+            margin: 18px auto;
+            line-height: 1.7;
+            font-size: 18px;
+            text-align: left;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #fff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Meu Portfólio</h1>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#conceitos">Conceitos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Bem-vindo ao Meu Portfólio!</h2>
+        <p>Este é um site desenvolvido para a disciplina Publicar Aplicações Web.</p>
+        <button onclick="rolarParaSobre()">Saiba Mais</button>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <h2>Sobre Mim</h2>
+        <p>Sou um desenvolvedor em formação e este site demonstra meus conhecimentos em HTML, CSS, JavaScript e publicação na Vercel.</p>
+    </section>
+
+    <!-- SEÇÃO DE CONCEITOS ATUALIZADA -->
+    <section id="conceitos" class="conceitos">
+        <h2>Conceitos Aplicados no Projeto</h2>
+
+        <p><strong>1. Estrutura de páginas (HTML)</strong><br>
+        O HTML é a base da construção de qualquer página web. Neste projeto, ele foi usado para criar a estrutura lógica do site, dividindo o conteúdo em seções como cabeçalho, conteúdo principal e rodapé. Foram utilizadas tags semânticas como &lt;header&gt;, &lt;nav&gt; e &lt;section&gt;, que tornam o código mais organizado, acessível e fácil de entender. A hierarquia com títulos e parágrafos também ajuda mecanismos de busca e leitores de tela.</p>
+
+        <p><strong>2. Estilização responsiva (CSS)</strong><br>
+        O CSS trouxe o design do projeto, controlando cores, tamanhos, fontes e espaçamentos. Além disso, técnicas de responsividade foram aplicadas para permitir que o site funcione bem em diferentes dispositivos, como celulares, tablets e computadores. Foram utilizadas unidades relativas, flexbox e ajustes fluídos que garantem um layout adaptável.</p>
+
+        <p><strong>3. Interatividade (JavaScript)</strong><br>
+        O JavaScript adicionou comportamento dinâmico ao site. A função implementada realiza uma rolagem suave até a seção desejada, tornando a navegação mais fluida e agradável. Mesmo simples, essa funcionalidade demonstra como o JavaScript melhora a experiência do usuário. Ele também possibilitaria animações, validações e interações mais avançadas.</p>
+
+        <p><strong>4. Organização do projeto</strong><br>
+        O projeto foi estruturado separando conteúdo (HTML), estilo (CSS) e comportamento (JS). Essa prática facilita a manutenção, entendimento e evolução do código. Mesmo unificando tudo no HTML final para facilitar a publicação, cada parte continua organizada e claramente separada dentro do arquivo.</p>
+
+        <p><strong>5. Boas práticas de publicação</strong><br>
+        O código foi mantido limpo, com nomes diretos, formatação adequada e estrutura sem dependências externas desnecessárias. O site foi preparado para funcionar corretamente em plataformas de deploy como o Vercel, garantindo compatibilidade, desempenho e carregamento rápido.</p>
+
+        <p><strong>6. Uso de Git e GitHub</strong><br>
+        O Git foi utilizado para registrar e versionar cada alteração do projeto, garantindo segurança e histórico das modificações. O GitHub serviu como plataforma para armazenar o código na nuvem, permitindo compartilhamento, colaboração e integração direta com o Vercel para publicação contínua. Isso demonstra domínio de ferramentas usadas profissionalmente no desenvolvimento web moderno.</p>
+    </section>
+
+    <section id="contato" class="contato">
+        <h2>Contato</h2>
+        <p>Entre em contato por e-mail: <strong>email@exemplo.com</strong></p>
+    </section>
+
+    <footer>
+        <p>© 2025 - Meu Portfólio</p>
+    </footer>
+
+    <!-- JAVASCRIPT EMBUTIDO -->
+    <script>
+        function rolarParaSobre() {
+            document.getElementById("sobre").scrollIntoView({ behavior: "smooth" });
+        }
+    </script>
+
+</body>
+</html>
